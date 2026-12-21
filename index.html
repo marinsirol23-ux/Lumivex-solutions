@@ -5,14 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lumivex Solutions — moderna arhitektonska sjenila</title>
   <meta name="description" content="Lumivex Solutions projektira, razvija i izrađuje moderna arhitektonska sjenila za luksuzne i suvremene objekte — od ideje, CAD razrade i vizuala do rješenja ključ u ruke.">
+  <link rel="canonical" href="https://www.lumivex-solutions.com/">
+  <meta property="og:url" content="https://www.lumivex-solutions.com/">
   <meta name="theme-color" content="#080b0f">
   <meta property="og:title" content="Lumivex Solutions — sjenila koja postaju dio arhitekture">
   <meta property="og:description" content="Premium projektiranje, razvoj i izrada modernih sjenila i arhitektonskih sustava.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="./assets/images/hero-villa.jpg">
+  <meta property="og:image" content="https://www.lumivex-solutions.com/assets/images/villa-dan.webp">
   <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="./assets/images/hero-villa.webp">
+  <script src="./assets/js/cover.js"></script>
   <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/studio.css">
+  <link rel="stylesheet" href="./assets/css/local.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Preskoči na sadržaj</a>
@@ -27,6 +31,7 @@
     </button>
 
     <nav class="site-nav" data-nav>
+      <a class="villa-link" href="#vila">3D vila</a>
       <a href="#usluge">Usluge</a>
       <a href="#sustavi">Sustavi</a>
       <a href="#proces">Proces</a>
@@ -36,22 +41,121 @@
   </header>
 
   <main id="main">
-    <section class="hero" aria-label="Početna sekcija">
-      <picture>
-        <source srcset="./assets/images/hero-villa.webp" type="image/webp">
-        <img class="hero-bg" src="./assets/images/hero-villa.jpg" alt="Premium render suvremene vile s integriranim arhitektonskim sjenilima" width="1920" height="1081" loading="eager">
-      </picture>
-      <div class="hero-overlay"></div>
-      <div class="hero-content container">
-        <div class="eyebrow">Lumivex Solutions · premium shading design</div>
-        <h1>Sjenila koja postaju dio arhitekture.</h1>
+<section class="studio-section" aria-label="Vila s interaktivnim sjenilima" id="vila">
+      <div id="journey">
+        <div id="terasa"></div>
+        <div class="showroom intro" id="showroom">
+          <div class="arrival" id="arrival">
+            <div class="villa-photo">
+              <img id="villa-cover" fetchpriority="high" alt="Vila nad morem s kliznim i sklopivim sjenilima uz bazen" width="1620" height="971">
+              <noscript><img src="./assets/images/villa-dan.webp" alt="Vila uz more sa sjenilima"></noscript>
+              <button type="button" class="pin" data-pin="0" style="--x:46.8%;--y:68.6%" aria-label="Natkrivena terasa, klizna sjenila"><span>Natkrivena terasa</span></button>
+              <button type="button" class="pin" data-pin="1" style="--x:47.6%;--y:48.6%" aria-label="Soba uz more, sklopiva sjenila"><span>Soba uz more</span></button>
+              <button type="button" class="pin" data-pin="2" style="--x:72.4%;--y:31%" aria-label="Glavna soba, klizna sjenila"><span>Glavna soba</span></button>
+            </div>
+            <div class="villa-caption">
+              <div class="section-kicker">Arhitektonska sjenila</div>
+              <h1>Sjenila koja <br>postaju dio <br>arhitekture.</h1>
+              <p>Odaberite točku na vili i isprobajte sjenila.</p>
+              <a class="button button-primary explore" href="#terasa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2 22 7.5v10L12 23 2 17.5v-10Z M2 7.5 12 13l10-5.5M12 13v10"/></svg>Istraži u 3D</a>
+            </div>
+            <div class="villa-base">
+              <a href="#pristup"><span aria-hidden="true">↓</span> Otkrijte Lumivex</a>
+              <div class="intro-light" role="group" aria-label="Rasvjeta">
+<button data-time="0" aria-label="Jutro" title="Jutro"><svg viewBox="0 0 24 24"><path d="M2 17h20M6 17a6 6 0 0 1 12 0M12 3v4M3 9l2 2m16-2-2 2M5 21h14"/></svg><span>Jutro</span></button>
+<button data-time="1" aria-label="Dan" title="Dan"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4"/></svg><span>Dan</span></button>
+<button data-time="2" aria-label="Noć" title="Noć"><svg viewBox="0 0 24 24"><path d="M21 13A9.2 9.2 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/></svg><span>Noć</span></button>
+</div>
+            </div>
+            <div class="entry-status" role="status"></div>
+          </div>
+          <img hidden id="forest-texture" alt="">
+          <script type="application/octet-stream" id="skyfile"></script>
+          <div class="stage">
+<div id="glass"><canvas id="villa" aria-label="Trodimenzionalna terasa s pomičnim sjenilima. Za promjenu kuta povucite po prikazu ili odaberite jedan od osam pogleda."></canvas></div>
+<div id="wait3d"><span>Pripremam prikaz terase…</span></div>
+<div class="stage-top"><div class="id-area"><button id="back-villa" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4 M11 5l-7 7 7 7"/></svg>Početni prikaz</button><span id="bay-tag">Natkrivena terasa</span><small id="config">GLIDE</small></div>
+<div class="tools">
+<div class="light-select" role="group" aria-label="Rasvjeta">
+<button data-time="0" aria-label="Jutro" title="Jutro"><svg viewBox="0 0 24 24"><path d="M2 17h20M6 17a6 6 0 0 1 12 0M12 3v4M3 9l2 2m16-2-2 2M5 21h14"/></svg><span>Jutro</span></button>
+<button data-time="1" aria-label="Dan" title="Dan"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4"/></svg><span>Dan</span></button>
+<button data-time="2" aria-label="Noć" title="Noć"><svg viewBox="0 0 24 24"><path d="M21 13A9.2 9.2 0 0 1 11 3a9.1 9.1 0 1 0 10 10Z"/></svg><span>Noć</span></button>
+</div><button id="reset-camera" title="Vrati kut kamere" aria-label="Vrati kut kamere"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 6M4 4v6h6"/></svg></button>
+<button id="expand" title="Povećaj prikaz" aria-label="Povećaj prikaz" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+</div></div>
+<div class="camera-row" id="angles" role="group" aria-label="Pogled kamere"><button data-cam="0" aria-pressed="true">Izvana</button><button data-cam="1">Iznutra</button><button data-cam="2">Bazen</button><button data-cam="3">Iz zraka</button><button data-cam="4">Detalj</button><button data-cam="5">Prag</button><button data-cam="6">Prilaz</button><button data-cam="7">Vrt</button></div>
+</div>
+<aside aria-label="Upravljanje sjenilima" class="panel-3d">
+<div id="locations" role="group" aria-label="Lokacija sjenila">
+<button data-bay="-1" type="button"><svg aria-hidden="true" viewBox="0 0 24 20"><path d="M1 18h22M3 18V8h18v10M6 8V2h13v6M10 2v6m4-6v6M8 8v10m9-10v10M3 12h18"/></svg>Cijela Villa</button>
+<button data-bay="0"><b>01</b>Terasa</button>
+<button data-bay="1"><b>02</b>Soba uz more</button>
+<button data-bay="2"><b>03</b>Glavna soba</button>
+</div>
+<div class="dock">
+<div class="travel"><div class="micro motion-label"><span>Otvorenost</span> <output id="percentage" for="range">60 %</output></div>
+<input id="range" type="range" min="0" max="100" step="1" value="60" aria-label="Otvorenost sjenila">
+</div>
+<div class="drive" role="group" aria-label="Pomakni sjenila">
+<button id="openpanel"><svg viewBox="0 0 24 24"><path d="M2 5v14m20-14v14M5 12h14M8 9l-3 3 3 3M16 9l3 3-3 3"/></svg>Otvori</button>
+<button id="stop"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1" fill="currentColor"/></svg>Zaustavi</button>
+<button id="closepanel"><svg viewBox="0 0 24 24"><path d="M2 5v14m20-14v14M3 12h6m6 0h6M7 9l3 3-3 3M17 9l-3 3 3 3"/></svg>Zatvori</button>
+</div>
+<div class="extras">
+<button id="scenesBtn" aria-controls="scenes" aria-expanded="false">Scenariji <span>⌃</span></button>
+<button id="materialsBtn" aria-controls="materials" aria-expanded="false">Ispuna <span>⌃</span></button>
+<button id="take" class="ask-villa">Želim ovakvo rješenje <span>↗</span></button>
+</div>
+</div>
+</aside>
+<div id="scenes" class="popover" hidden>
+<div class="pop-title"><span>Ugođaj vile</span><button data-dismiss aria-label="Zatvori scenarije">×</button></div>
+<button data-scene="0">Dobro jutro<small>Jutarnje svjetlo · otvorena sjenila</small></button>
+<button data-scene="1">Zaštita od sunca<small>Dan · djelomična sjena</small></button>
+<button data-scene="2">Večernja privatnost<small>Noćna rasvjeta · zatvorena sjenila</small></button>
+<button id="allopen">Otvori sve</button></div>
+<div id="materials" class="popover" hidden>
+<div class="pop-title"><span id="mat-location">Natkrivena terasa</span><button data-dismiss aria-label="Zatvori odabir ispune">×</button></div>
+<div class="palette"><div class="micro">Boja krila <span id="frame-name"></span></div><div class="samples" id="frames" role="group" aria-label="Boja krila"></div></div>
+<div class="fill-mode">
+<div class="toggle" role="group" aria-label="Vrsta ispune"><button data-fill="0">Letve</button><button data-fill="1">Perforirani lim</button><button data-fill="2">Keramika</button></div>
+<small id="mixed-fill" hidden>Ispune se razlikuju. Odaberite vrstu za sva tri sjenila.</small>
+<div id="ceramic-note" hidden><span class="tile-sample" aria-hidden="true"></span><div><b>Keramika</b><small>Ista nijansa i tekstura kao na fasadi vile.</small></div></div>
+<div class="toggle" id="direction" role="group" aria-label="Smjer letvi"><button data-axis="0">▥　Okomito</button><button data-axis="1">▤　Vodoravno</button></div>
+<div id="perforations" hidden><div class="micro"><span id="pattern-name"></span><span id="open-fraction"></span></div>
+<div id="patterns" class="samples" role="group" aria-label="Uzorak perforacije"></div></div>
+<label id="gap-field" class="adjustment" for="gap">
+<span>Razmak letvi</span><output id="gap-value" for="gap">25 mm</output>
+<input id="gap" type="range" min="25" max="90" step="1" value="25" aria-label="Svijetli razmak između letvi u milimetrima">
+</label>
+<label id="density-field" class="adjustment" for="density" hidden>
+<span>Gustoća perforacije</span><output id="density-value" for="density">3 / 6</output>
+<input id="density" type="range" min="1" max="6" step="1" value="3" aria-label="Gustoća perforacije" aria-describedby="density-ends open-fraction">
+<small id="density-ends">1 · Gušće <span>Rjeđe · 6</span></small>
+</label></div>
+<div class="palette" id="palette-fill"><div class="micro">Boja ispune <span id="fill-name"></span></div>
+<div class="samples" id="inlays" role="group" aria-label="Boja ispune"></div></div>
+<div id="mixture">
+<div class="micro">5 tonova drva <button type="button" id="remix">Izmiješaj ↻</button></div>
+<div class="samples" id="mixes" role="group" aria-label="Mješavine drva"></div></div>
+
+<button id="applyall">Primijeni na cijelu vilu</button></div>
+</div></div>
+</section>
+
+
+
+<section class="container intro-band" id="pristup" aria-label="Naš pristup">
+      <div><div class="eyebrow">Od projekta do izvedbe</div>
+
         <p class="hero-lead">Projektiranje, razvoj i izrada modernih sjenila i arhitektonskih sustava za luksuzne i suvremene objekte.</p>
         <div class="hero-actions">
           <a href="#kontakt" class="button button-primary">Pošalji upit</a>
           <a href="#usluge" class="button button-ghost">Istraži usluge</a>
+          <a href="./projekti.html" class="button button-ghost">Projekti</a>
         </div>
       </div>
-      <div class="hero-metrics container" aria-label="Ključne vrijednosti">
+      <div class="hero-metrics" aria-label="Ključne vrijednosti">
         <div><strong>01</strong><span>Arhitektonski minimalizam</span></div>
         <div><strong>02</strong><span>Tehnički izvediva rješenja</span></div>
         <div><strong>03</strong><span>Realistični vizuali i CAD razrada</span></div>
@@ -59,7 +163,7 @@
     </section>
 
     <section class="intro section container" id="identitet">
-      <div class="section-kicker">Vizija i identitet brenda</div>
+      <div class="section-kicker">Lumivex Solutions</div>
       <div class="intro-grid">
         <div>
           <h2>Moderna arhitektura, tehnička stručnost i premium dizajn u jednom sustavu.</h2>
@@ -82,7 +186,11 @@
 
       <div class="container service-grid">
         <article class="service-card reveal">
-          <picture><source srcset="./assets/images/idea-development.webp" type="image/webp"><img src="./assets/images/idea-development.jpg" alt="Arhitektonski studio s konceptualnim skicama i uzorcima materijala" loading="lazy"></picture>
+          <picture>
+            <source type="image/avif" srcset="./assets/images/idea-development-480.avif 480w, ./assets/images/idea-development-760.avif 760w, ./assets/images/idea-development-1080.avif 1080w, ./assets/images/idea-development-1400.avif 1400w" sizes="(max-width: 760px) 100vw, (max-width: 1200px) 50vw, 580px">
+            <source srcset="./assets/images/idea-development.webp" type="image/webp">
+            <img src="./assets/images/idea-development.jpg" alt="Arhitektonski studio s konceptualnim skicama i uzorcima materijala" loading="lazy" width="1400" height="1050" decoding="async">
+          </picture>
           <div class="service-content">
             <span>01</span>
             <h3>Razvoj ideje</h3>
@@ -91,16 +199,24 @@
         </article>
 
         <article class="service-card reveal">
-          <picture><source srcset="./assets/images/consultation.webp" type="image/webp"><img src="./assets/images/consultation.jpg" alt="Konzultacije o odabiru sjenila s uzorcima i prezentacijskim tabletom" loading="lazy"></picture>
+          <picture>
+            <source type="image/avif" srcset="./assets/images/consultation-480.avif?v=2 480w, ./assets/images/consultation-760.avif?v=2 760w, ./assets/images/consultation-1080.avif?v=2 1080w, ./assets/images/consultation-1448.avif?v=2 1448w" sizes="(max-width: 760px) 100vw, (max-width: 1200px) 50vw, 580px">
+            <source srcset="./assets/images/consultation.webp?v=2" type="image/webp">
+            <img src="./assets/images/consultation.jpg?v=2" alt="Odabir sjenila uz uzorke metalnih profila, drva, kompozita i perforiranog lima na stolu" loading="lazy" width="1448" height="1086" decoding="async">
+          </picture>
           <div class="service-content">
             <span>02</span>
             <h3>Konzultacije pri odabiru sjenila</h3>
-            <p>Pomažemo odabrati sustav koji najbolje odgovara objektu: klizna, harmo, fiksna ili motorizirana sjenila. U obzir ulaze estetika, smjer otvaranja, opterećenja, održavanje i odnos prema postojećoj arhitekturi.</p>
+            <p>Pomažemo odabrati sustav koji najbolje odgovara objektu: klizna, sklopiva, fiksna ili motorizirana sjenila. U obzir ulaze estetika, smjer otvaranja, opterećenja, održavanje i odnos prema postojećoj arhitekturi.</p>
           </div>
         </article>
 
         <article class="service-card reveal">
-          <picture><source srcset="./assets/images/turnkey.webp" type="image/webp"><img src="./assets/images/turnkey.jpg" alt="Gotovo premium arhitektonsko rješenje s integriranim sjenilima i materijalima" loading="lazy"></picture>
+          <picture>
+            <source type="image/avif" srcset="./assets/images/turnkey-480.avif 480w, ./assets/images/turnkey-760.avif 760w, ./assets/images/turnkey-1080.avif 1080w, ./assets/images/turnkey-1400.avif 1400w" sizes="(max-width: 760px) 100vw, (max-width: 1200px) 50vw, 580px">
+            <source srcset="./assets/images/turnkey.webp" type="image/webp">
+            <img src="./assets/images/turnkey.jpg" alt="Gotovo premium arhitektonsko rješenje s integriranim sjenilima i materijalima" loading="lazy" width="1400" height="1050" decoding="async">
+          </picture>
           <div class="service-content">
             <span>03</span>
             <h3>Rješenja ključ u ruke</h3>
@@ -109,7 +225,11 @@
         </article>
 
         <article class="service-card reveal">
-          <picture><source srcset="./assets/images/cad-design.webp" type="image/webp"><img src="./assets/images/cad-design.jpg" alt="CAD radna stanica s tehničkim nacrtima arhitektonskih sjenila" loading="lazy"></picture>
+          <picture>
+            <source type="image/avif" srcset="./assets/images/cad-design-480.avif 480w, ./assets/images/cad-design-760.avif 760w, ./assets/images/cad-design-1080.avif 1080w, ./assets/images/cad-design-1400.avif 1400w" sizes="(max-width: 760px) 100vw, (max-width: 1200px) 50vw, 580px">
+            <source srcset="./assets/images/cad-design.webp" type="image/webp">
+            <img src="./assets/images/cad-design.jpg" alt="CAD radna stanica s tehničkim nacrtima arhitektonskih sjenila" loading="lazy" width="1400" height="1050" decoding="async">
+          </picture>
           <div class="service-content">
             <span>04</span>
             <h3>CAD projektiranje i ucrtavanje</h3>
@@ -118,7 +238,11 @@
         </article>
 
         <article class="service-card reveal service-card-wide">
-          <picture><source srcset="./assets/images/visualization.webp" type="image/webp"><img src="./assets/images/visualization.jpg" alt="Studio za izradu realističnih vizuala gotovog izgleda proizvoda" loading="lazy"></picture>
+          <picture>
+            <source type="image/avif" srcset="./assets/images/visualization-480.avif 480w, ./assets/images/visualization-760.avif 760w, ./assets/images/visualization-1080.avif 1080w, ./assets/images/visualization-1400.avif 1400w" sizes="(max-width: 1000px) 100vw, 700px">
+            <source srcset="./assets/images/visualization.webp" type="image/webp">
+            <img src="./assets/images/visualization.jpg" alt="Studio za izradu realističnih vizuala gotovog izgleda proizvoda" loading="lazy" width="1400" height="1050" decoding="async">
+          </picture>
           <div class="service-content">
             <span>05</span>
             <h3>Izrada vizuala gotovog izgleda proizvoda</h3>
@@ -132,15 +256,26 @@
       <div class="container system-layout">
         <div class="system-copy">
           <div class="section-kicker">Sustavi i ispune</div>
-          <h2>Rješenja za suvremene fasade, terase i eksterijere.</h2>
-          <p>Pristup je fleksibilan: sjenilo se ne bira samo kao gotov proizvod, već se razvija prema objektu, arhitektonskoj ideji i tehničkim uvjetima.</p>
+          <h2>Ista vila, sasvim drugi doživljaj.</h2>
+          <p>Ujutro otvorite terasu prema moru. Za ručkom pomaknite sjenila tek toliko da sjena prekrije stol. Navečer zatvorite krila i pretvorite terasu u privatni dnevni boravak na otvorenom.</p>
+          <p>I izvana se mijenja cijela kuća. Staklene plohe ustupaju mjesto toplim tonovima drva, a prozor spavaće sobe nestaje iza keramike u boji fasade.</p>
+          <a class="button button-ghost" href="#terasa">Upravljaj sjenilima u 3D <span aria-hidden="true">↑</span></a>
         </div>
+        <figure class="facade-compare">
+          <div class="facade-pair villa-pair">
+            <img src="./assets/images/villa-dan-sm.webp" srcset="./assets/images/villa-dan-sm.webp 960w, ./assets/images/villa-dan.webp 1620w" sizes="(max-width: 1000px) 94vw, 660px" alt="Vila s kliznim i sklopivim sjenilima i ukrasnim ispunama." width="1620" height="971" loading="lazy" decoding="async">
+            <img class="facade-open" src="./assets/images/villa-bare-sm.webp" srcset="./assets/images/villa-bare-sm.webp 960w, ./assets/images/villa-bare.webp 1620w" sizes="(max-width: 1000px) 94vw, 660px" alt="Ista vila bez sjenila i ukrasnih ispuna." width="1620" height="971" loading="lazy" decoding="async">
+            <span class="split-grip" aria-hidden="true"><svg viewBox="0 0 32 20"><path d="M11 4 5 10 11 16M21 4 27 10 21 16"/></svg></span>
+            <input id="compare" type="range" min="0" max="100" value="50" aria-label="Usporedite vilu bez sjenila i sa sjenilima" aria-valuetext="Pola bez sjenila, pola sa sjenilima">
+          </div>
+          <figcaption><button type="button" data-side="100">Bez sjenila</button><span>Povucite za usporedbu</span><button type="button" data-side="0">Sa sjenilima</button></figcaption>
+        </figure>
         <div class="system-list">
-          <div><strong>Klizna sjenila</strong><span>Linearno kretanje, čiste ravnine i precizna integracija vodilica.</span></div>
-          <div><strong>Harmo sjenila</strong><span>Fleksibilno otvaranje krila i snažan arhitektonski efekt.</span></div>
-          <div><strong>Fiksni brisoleji</strong><span>Kontinuirana zaštita, ritam lamela i moderan fasadni karakter.</span></div>
-          <div><strong>Motorizirani sustavi</strong><span>Komfor, automatizacija i kontrola svjetla prema potrebama prostora.</span></div>
-          <div><strong>Premium ispune</strong><span>Aluminijske lamele, WPC paneli, Alubond, perforirani lim, pune ploče i cementne ploče.</span></div>
+          <div><strong>Klizna sjenila</strong><span>Pomaknite sjenu od stola do kutka za čitanje, a pogled prema vrtu ostavite otvorenim.</span></div>
+          <div><strong>Sklopiva sjenila</strong><span>Krila se slažu uz rub otvora. Iz spavaće sobe otvara se pogled na cijelu uvalu.</span></div>
+          <div><strong>Fiksni brisoleji</strong><span>Letve zaklanjaju pogled s ulice i iscrtavaju sjene koje putuju zidom.</span></div>
+          <div><strong>Motorizirana sjenila</strong><span>Jednim dodirom zaklonite i visoke otvore kojima ne možete prići.</span></div>
+          <div><strong>Izbor ispune</strong><span>Odaberite koliko svjetla propuštaju letve ili perforirani lim. Za potpun zaklon odaberite keramiku.</span></div>
         </div>
       </div>
     </section>
@@ -165,7 +300,11 @@
 
     <section class="section material-showcase container">
       <div class="showcase-card">
-        <picture><source srcset="./assets/images/studio-technical.webp" type="image/webp"><img src="./assets/images/studio-technical.jpg" alt="Tehnički studio s CAD prikazom modernih sjenila" loading="lazy"></picture>
+        <picture>
+            <source type="image/avif" srcset="./assets/images/studio-technical-480.avif 480w, ./assets/images/studio-technical-760.avif 760w, ./assets/images/studio-technical-1080.avif 1080w, ./assets/images/studio-technical-1400.avif 1400w" sizes="(max-width: 1000px) 100vw, 700px">
+            <source srcset="./assets/images/studio-technical.webp" type="image/webp">
+            <img src="./assets/images/studio-technical.jpg" alt="Tehnički studio s CAD prikazom modernih sjenila" loading="lazy" width="1400" height="1050" decoding="async">
+          </picture>
         <div class="showcase-content">
           <div class="section-kicker">Tehnička preciznost</div>
           <h2>Detalji koji odlučuju o kvaliteti konačnog izgleda.</h2>
@@ -188,6 +327,22 @@
       </div>
     </section>
 
+    <section id="upit" class="container" aria-label="Projektni upit s odabranim sjenilima" hidden>
+      <h2>Vaš projektni upit</h2>
+<form id="request" novalidate>
+<div id="saved-view" hidden>
+<img id="proof" alt="Odabrana konfiguracija vile">
+<div><strong>Vaš odabir sjenila</strong><p id="options"></p>
+<div class="save-links"><a id="download" download="Lumivex-vila.jpg">Spremite sliku</a><button type="button" id="remove-view">Uklonite odabir</button></div></div></div>
+<div class="fields"><label>Vaša uloga<select id="role"><option>Vlasnik ili investitor</option><option>Arhitekt ili projektant</option><option>Drugi sudionik</option></select></label>
+<label>Faza projekta<select id="phase"><option>Idejno rješenje</option><option>Glavni projekt</option><option>Izvedbeni projekt</option><option>Gradnja</option><option>Postojeći objekt</option></select></label></div>
+<label>Mjesto ili regija (neobavezno)<input id="place" type="text" maxlength="70" placeholder="Npr. okolica Zadra"></label>
+<label>Što želite postići?<textarea id="wish" maxlength="550" placeholder="Želimo sačuvati pogled prema moru, a zakloniti blagovaonicu od susjedne terase." required></textarea></label>
+<p class="small muted">Upit ćete pregledati i poslati u svojoj aplikaciji za e-poštu. Ondje možete priložiti i nacrte.</p>
+<div class="formfoot"><button class="button button-primary" type="submit">Pripremite e-poruku <span class="arr">↗</span></button><button class="txtlink" type="button" id="copy">Kopirajte upit</button></div>
+<button id="draft" type="button" class="txtlink" hidden>Preuzmite nacrt e-poruke sa slikom (.eml) ↓</button><p class="small" id="notice" role="status"></p><textarea id="fallback" hidden readonly aria-label="Tekst za kopiranje" style="display:none"></textarea>
+</form>
+    </section>
     <section class="cta section" id="kontakt">
       <div class="container cta-inner">
         <div>
@@ -232,10 +387,13 @@
     "@type": "Organization",
     "name": "Lumivex Solutions",
     "email": "info@lumivex-solutions.com",
-    "url": "https://marinsirol23-ux.github.io/Lumivex-solutions/",
+    "url": "https://www.lumivex-solutions.com/",
     "description": "Projektiranje, razvoj i izrada modernih arhitektonskih sjenila za suvremene objekte."
   }
   </script>
   <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/usporedba.js" defer></script>
+  <script src="./assets/js/upit.js" defer></script>
+  <script src="./assets/js/vila.js" defer></script>
 </body>
 </html>

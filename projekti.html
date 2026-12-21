@@ -5,9 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projekti — Lumivex Solutions</title>
   <meta name="description" content="Projekti i konceptualni vizuali Lumivex Solutions — moderna arhitektonska sjenila, lamele, perforirani paneli i premium rješenja za eksterijere.">
+  <link rel="canonical" href="https://www.lumivex-solutions.com/projekti.html">
+  <meta property="og:url" content="https://www.lumivex-solutions.com/projekti.html">
   <meta name="theme-color" content="#080b0f">
   <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/local.css">
 </head>
 <body class="subpage">
   <header class="site-header is-scrolled" data-header>
@@ -18,6 +21,7 @@
     <button class="nav-toggle" type="button" data-nav-toggle aria-label="Otvori izbornik" aria-expanded="false"><span></span><span></span><span></span></button>
 
     <nav class="site-nav" data-nav>
+      <a class="villa-link" href="./index.html#vila">3D vila</a>
       <a href="./index.html#usluge">Usluge</a>
       <a href="./index.html#sustavi">Sustavi</a>
       <a href="./index.html#proces">Proces</a>
@@ -26,83 +30,130 @@
     </nav>
   </header>
 
-  <main>
-    <section class="page-hero section">
-      <div class="container page-hero-grid">
-        <div>
-          <div class="section-kicker">Projekti</div>
-          <h1>Vizuali modernih arhitektonskih sjenila.</h1>
-          <p>Od koncepta do konačnog dojma na objektu — prikaz primjene lamela, perforiranih panela, kliznih i harmo rješenja u modernoj arhitekturi.</p>
-          <a class="button button-primary" href="./index.html#kontakt">Pošalji upit</a>
-        </div>
-
-        <picture>
-          <source srcset="./assets/images/projects/projekt-villa-lamela-bazen.webp" type="image/webp">
-          <img src="./assets/images/projects/projekt-villa-lamela-bazen.jpg" alt="Moderna vila s vertikalnim lamelama i bazenom" loading="eager">
-        </picture>
-      </div>
-    </section>
-
-    <section class="section container">
-      <div class="section-heading">
-        <div>
-          <div class="section-kicker">Galerija</div>
-          <h2>Konceptualni projekti i prezentacijski vizuali.</h2>
-        </div>
-        <p>Primjeri prikazuju različite arhitektonske scenarije: eksterijer s ambijentalnom rasvjetom, premium villu, unutarnji pogled s perforiranim panelima i fasadu s kombinacijom kamena, drva i aluminijskih grilja.</p>
-      </div>
-
-      <div class="service-grid">
-        <article class="service-card service-card-wide reveal">
-          <picture>
-            <source srcset="./assets/images/projects/projekt-eksterijer-tus-sjenila.webp" type="image/webp">
-            <img src="./assets/images/projects/projekt-eksterijer-tus-sjenila.jpg" alt="Eksterijer s arhitektonskim sjenilima i ambijentalnom rasvjetom" loading="lazy">
-          </picture>
-          <div class="service-content">
-            <span>01</span>
-            <h3>Eksterijer s ambijentalnim detaljima</h3>
-            <p>Premium vanjski prostor s naglaskom na atmosferu, integriranu rasvjetu i vertikalni ritam sjenila koji prati modernu arhitekturu objekta.</p>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <picture>
-            <source srcset="./assets/images/projects/projekt-villa-lamela-bazen.webp" type="image/webp">
-            <img src="./assets/images/projects/projekt-villa-lamela-bazen.jpg" alt="Moderna vila s vertikalnim lamelama i bazenom" loading="lazy">
-          </picture>
-          <div class="service-content">
-            <span>02</span>
-            <h3>Vila s vertikalnim lamelama</h3>
-            <p>Prikaz lamelnih sustava kao arhitektonskog elementa koji kombinira privatnost, zaštitu od sunca i izražen premium karakter fasade.</p>
-          </div>
-        </article>
-
-        <article class="service-card reveal">
-          <picture>
-            <source srcset="./assets/images/projects/projekt-interijer-perforirani-paneli.webp" type="image/webp">
-            <img src="./assets/images/projects/projekt-interijer-perforirani-paneli.jpg" alt="Interijer s perforiranim panelima i kliznim sjenilima" loading="lazy">
-          </picture>
-          <div class="service-content">
-            <span>03</span>
-            <h3>Perforirani paneli iz interijera</h3>
-            <p>Unutarnji doživljaj kliznih panela s dekorativnom perforacijom — kontrola pogleda, privatnosti i svjetla bez narušavanja estetike prostora.</p>
-          </div>
-        </article>
-
-        <article class="service-card service-card-wide reveal">
-          <picture>
-            <source srcset="./assets/images/projects/projekt-fasada-drvo-kamen-grilje.webp" type="image/webp">
-            <img src="./assets/images/projects/projekt-fasada-drvo-kamen-grilje.jpg" alt="Fasada s drvenim lamelama, kamenom i griljama" loading="lazy">
-          </picture>
-          <div class="service-content">
-            <span>04</span>
-            <h3>Kombinacija kamena, drva i aluminija</h3>
-            <p>Modernistički pristup objektu gdje sjenila, grilje i obloge rade kao jedinstvena kompozicija fasade, uz naglasak na čiste linije i detalje.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-  </main>
+<main class="project-index container">
+ <div class="projects-heading">
+  <div><div class="section-kicker">Projekti</div><h1>Prije i poslije.</h1></div>
+  <p>Šest konceptualnih prikaza. Povucite klizač preko slike i usporedite istu kuću bez sjenila i sa sjenilima.</p>
+ </div>
+ <article class="project" id="projekt-1">
+  <div class="figure-slot">
+   <figure class="facade-compare">
+    <div class="facade-pair">
+     <img class="facade-after" src="./assets/images/projects/1-after.webp" srcset="./assets/images/projects/1-after-sm.webp 720w, ./assets/images/projects/1-after.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="eager" decoding="async" alt="Vila od svijetlog kamena uz bazen sa sjenilima. Okomite letve u tonu hrasta">
+     <img class="facade-open" src="./assets/images/projects/1-before.webp" srcset="./assets/images/projects/1-before-sm.webp 720w, ./assets/images/projects/1-before.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="eager" decoding="async" alt="Vila od svijetlog kamena uz bazen bez sjenila">
+     <span class="split-grip" aria-hidden="true"><svg viewBox="0 0 32 20"><path d="M11 4 5 10 11 16"/></svg></span>
+     <input type="range" min="0" max="100" value="44" aria-label="Vila među borovima — usporedite prikaz bez sjenila i sa sjenilima">
+    </div>
+    <figcaption><button type="button" data-side="100">Bez sjenila</button><span>Povucite za usporedbu</span><button type="button" data-side="0">Sa sjenilima</button></figcaption>
+   </figure>
+   <button type="button" class="zoom-button" aria-label="Povećaj prikaz — Vila među borovima"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+  <div class="project-text"><div class="section-kicker">01 &nbsp; / &nbsp; Klizna sjenila</div>
+   <h2>Vila među borovima</h2><p class="finish">Okomite letve u tonu hrasta</p><p>Drvene letve odvajaju prostor za sjedenje od pogleda s obale, dok izlaz na bazen ostaje otvoren.</p>
+   <a href="./index.html#kontakt">Pošalji upit <span aria-hidden="true">↗</span></a>
+  </div>
+ </article>
+<article class="project" id="projekt-2">
+  <div class="figure-slot">
+   <figure class="facade-compare">
+    <div class="facade-pair">
+     <img class="facade-after" src="./assets/images/projects/2-after.webp" srcset="./assets/images/projects/2-after-sm.webp 720w, ./assets/images/projects/2-after.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Betonska kuća s javorom u prednjem vrtu sa sjenilima. Perforirani aluminij u tonu betona">
+     <img class="facade-open" src="./assets/images/projects/2-before.webp" srcset="./assets/images/projects/2-before-sm.webp 720w, ./assets/images/projects/2-before.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Betonska kuća s javorom u prednjem vrtu bez sjenila">
+     <span class="split-grip" aria-hidden="true"><svg viewBox="0 0 32 20"><path d="M11 4 5 10 11 16"/></svg></span>
+     <input type="range" min="0" max="100" value="38" aria-label="Kuća s javorom — usporedite prikaz bez sjenila i sa sjenilima">
+    </div>
+    <figcaption><button type="button" data-side="100">Bez sjenila</button><span>Povucite za usporedbu</span><button type="button" data-side="0">Sa sjenilima</button></figcaption>
+   </figure>
+   <button type="button" class="zoom-button" aria-label="Povećaj prikaz — Kuća s javorom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+  <div class="project-text"><div class="section-kicker">02 &nbsp; / &nbsp; Teleskopska klizna sjenila</div>
+   <h2>Kuća s javorom</h2><p class="finish">Perforirani aluminij u tonu betona</p><p>Četiri krila klize po usporednim vodilicama i slažu se jedno iza drugoga uz desni rub otvora. Na mat površini isprepliću se dva valovita niza kružnih otvora.</p>
+   <a href="./index.html#kontakt">Pošalji upit <span aria-hidden="true">↗</span></a>
+  </div>
+ </article>
+<article class="project" id="projekt-3">
+  <div class="figure-slot">
+   <figure class="facade-compare">
+    <div class="facade-pair">
+     <img class="facade-after" src="./assets/images/projects/3-after.webp" srcset="./assets/images/projects/3-after-sm.webp 720w, ./assets/images/projects/3-after.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Kuća sa zabatnim krovom na rubu šume sa sjenilima. Puni WPC paneli u tonu oraha">
+     <img class="facade-open" src="./assets/images/projects/3-before.webp" srcset="./assets/images/projects/3-before-sm.webp 720w, ./assets/images/projects/3-before.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Kuća sa zabatnim krovom na rubu šume bez sjenila">
+     <span class="split-grip" aria-hidden="true"><svg viewBox="0 0 32 20"><path d="M11 4 5 10 11 16"/></svg></span>
+     <input type="range" min="0" max="100" value="44" aria-label="Planinska kuća — usporedite prikaz bez sjenila i sa sjenilima">
+    </div>
+    <figcaption><button type="button" data-side="100">Bez sjenila</button><span>Povucite za usporedbu</span><button type="button" data-side="0">Sa sjenilima</button></figcaption>
+   </figure>
+   <button type="button" class="zoom-button" aria-label="Povećaj prikaz — Planinska kuća"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+  <div class="project-text"><div class="section-kicker">03 &nbsp; / &nbsp; Klizna sjenila</div>
+   <h2>Planinska kuća</h2><p class="finish">Puni WPC paneli u tonu oraha</p><p>Tanki vodoravni spojevi ocrtavaju svaku dasku. Puna krila zaklanjaju dnevni boravak, a kroz ostakljeni zabat i dalje se vide vrhovi borova.</p>
+   <a href="./index.html#kontakt">Pošalji upit <span aria-hidden="true">↗</span></a>
+  </div>
+ </article>
+<article class="project" id="projekt-4">
+  <div class="figure-slot">
+   <figure class="facade-compare">
+    <div class="facade-pair">
+     <img class="facade-after" src="./assets/images/projects/4-after.webp" srcset="./assets/images/projects/4-after-sm.webp 720w, ./assets/images/projects/4-after.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Vila na obronku iznad mora sa sjenilima. Keramika u tonu travertina">
+     <img class="facade-open" src="./assets/images/projects/4-before.webp" srcset="./assets/images/projects/4-before-sm.webp 720w, ./assets/images/projects/4-before.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Vila na obronku iznad mora bez sjenila">
+     <span class="split-grip" aria-hidden="true"><svg viewBox="0 0 32 20"><path d="M11 4 5 10 11 16"/></svg></span>
+     <input type="range" min="0" max="100" value="44" aria-label="Kuća iznad uvale — usporedite prikaz bez sjenila i sa sjenilima">
+    </div>
+    <figcaption><button type="button" data-side="100">Bez sjenila</button><span>Povucite za usporedbu</span><button type="button" data-side="0">Sa sjenilima</button></figcaption>
+   </figure>
+   <button type="button" class="zoom-button" aria-label="Povećaj prikaz — Kuća iznad uvale"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+  <div class="project-text"><div class="section-kicker">04 &nbsp; / &nbsp; Sklopiva sjenila</div>
+   <h2>Kuća iznad uvale</h2><p class="finish">Keramika u tonu travertina</p><p>Uska krila širine do 80 cm sklapaju se prema van. Uvučene vodilice i uski spojevi ostavljaju keramiku u prvom planu.</p>
+   <a href="./index.html#kontakt">Pošalji upit <span aria-hidden="true">↗</span></a>
+  </div>
+ </article>
+<article class="project" id="projekt-5">
+  <div class="figure-slot">
+   <figure class="facade-compare">
+    <div class="facade-pair">
+     <img class="facade-after" src="./assets/images/projects/5-after.webp" srcset="./assets/images/projects/5-after-sm.webp 720w, ./assets/images/projects/5-after.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Osvijetljeni paviljon na obali u sumrak sa sjenilima. Alubond u tonu bakra">
+     <img class="facade-open" src="./assets/images/projects/5-before.webp" srcset="./assets/images/projects/5-before-sm.webp 720w, ./assets/images/projects/5-before.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Osvijetljeni paviljon na obali u sumrak bez sjenila">
+     <span class="split-grip" aria-hidden="true"><svg viewBox="0 0 32 20"><path d="M11 4 5 10 11 16"/></svg></span>
+     <input type="range" min="0" max="100" value="44" aria-label="Paviljon u sumrak — usporedite prikaz bez sjenila i sa sjenilima">
+    </div>
+    <figcaption><button type="button" data-side="100">Bez sjenila</button><span>Povucite za usporedbu</span><button type="button" data-side="0">Sa sjenilima</button></figcaption>
+   </figure>
+   <button type="button" class="zoom-button" aria-label="Povećaj prikaz — Paviljon u sumrak"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+  <div class="project-text"><div class="section-kicker">05 &nbsp; / &nbsp; Klizna sjenila</div>
+   <h2>Paviljon u sumrak</h2><p class="finish">Alubond u tonu bakra</p><p>Bakreni ton panela odražava toplu rasvjetu. U večernjim satima možete zakloniti samo dio dnevnog boravka.</p>
+   <a href="./index.html#kontakt">Pošalji upit <span aria-hidden="true">↗</span></a>
+  </div>
+ </article>
+<article class="project" id="projekt-6">
+  <div class="figure-slot">
+   <figure class="facade-compare">
+    <div class="facade-pair">
+     <img class="facade-after" src="./assets/images/projects/6-after.webp" srcset="./assets/images/projects/6-after-sm.webp 720w, ./assets/images/projects/6-after.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Kamena kuća s maslinama uz terasu sa sjenilima. Mat lim s motivom masline">
+     <img class="facade-open" src="./assets/images/projects/6-before.webp" srcset="./assets/images/projects/6-before-sm.webp 720w, ./assets/images/projects/6-before.webp 1536w" sizes="(max-width: 720px) 96vw, 1100px" width="1536" height="1024" loading="lazy" decoding="async" alt="Kamena kuća s maslinama uz terasu bez sjenila">
+     <span class="split-grip" aria-hidden="true"><svg viewBox="0 0 32 20"><path d="M11 4 5 10 11 16"/></svg></span>
+     <input type="range" min="0" max="100" value="9" aria-label="Kuća u masliniku — usporedite prikaz bez sjenila i sa sjenilima">
+    </div>
+    <figcaption><button type="button" data-side="100">Bez sjenila</button><span>Povucite za usporedbu</span><button type="button" data-side="0">Sa sjenilima</button></figcaption>
+   </figure>
+   <button type="button" class="zoom-button" aria-label="Povećaj prikaz — Kuća u masliniku"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+  <div class="project-text"><div class="section-kicker">06 &nbsp; / &nbsp; Sklopiva sjenila</div>
+   <h2>Kuća u masliniku</h2><p class="finish">Mat lim s motivom masline</p><p>Lijevi par djelomično se otvara prema terasi, a krila u sredini ostaju zatvorena. Iz blagovaonice se pruža slobodan pogled na vrt.</p>
+   <a href="./index.html#kontakt">Pošalji upit <span aria-hidden="true">↗</span></a>
+  </div>
+ </article>
+ <dialog id="project-view" aria-labelledby="gallery-title">
+  <div class="project-toolbar">
+   <h2 id="gallery-title"></h2>
+   <button class="previous" aria-label="Prethodni projekt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+   <span class="page-count"></span>
+   <button class="next" aria-label="Sljedeći projekt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+   <button class="close-view" aria-label="Zatvori prikaz" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+  </div>
+  <div class="project-content"></div>
+ </dialog>
+</main>
 
   <footer class="site-footer">
     <div class="container footer-grid">
@@ -113,5 +164,6 @@
   </footer>
 
   <script src="./assets/js/main.js" defer></script>
+  <script src="./assets/js/usporedba.js" defer></script>
 </body>
 </html>
