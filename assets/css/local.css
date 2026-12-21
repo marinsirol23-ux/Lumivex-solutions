@@ -257,3 +257,7 @@ body:has(#project-view[open]) .figure-slot:has(>.zoom-button:only-child){aspect-
 @media(max-width:375px){.intro-band .hero-actions .button{font-size:12px;padding-inline:9px}}
 @media(max-height:700px) and (max-width:660px){.villa-base{inset-inline:16px}}
 @media(prefers-reduced-motion:reduce){.pin::before{opacity:.65;inset:-4px}}
+
+.pin[data-pin="0"]{--x:46.8%;--y:68.6%}
+.pin[data-pin="1"]{--x:47.6%;--y:48.6%}
+.pin[data-pin="2"]{--x:72.4%;--y:31%}
