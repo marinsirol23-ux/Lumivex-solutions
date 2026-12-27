@@ -161,3 +161,13 @@ html{scroll-padding-top:12px}
 
 #request.has-files #draft{display:none!important}
 #request .delivery a{overflow-wrap:anywhere;color:var(--gold-2);text-decoration:underline}
+
+#request #draft{display:none!important}
+#request .website-field{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+#request[aria-busy=true] .button-primary{cursor:progress}
+#request #notice:empty{display:none}
+#request .delivery a{display:inline}
+#sent{border-left:2px solid var(--gold);padding:16px 24px;outline:none}
+#sent p{line-height:1.55;color:var(--muted)}
+#sent h3{margin:0 0 12px;font-size:clamp(23px,3vw,34px)}
+#sent button{cursor:pointer;font:inherit}
