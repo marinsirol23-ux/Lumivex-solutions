@@ -4,7 +4,7 @@
   function split(value){
    slider.value=value;
    slider.parentElement.style.setProperty('--split',value+'%');
-   slider.setAttribute('aria-valuetext',value+' % prikaza bez sjenila')
+   slider.setAttribute('aria-valuetext',Number(value)===0?'Bez sjenila':Number(value)===100?'Sa sjenilima':value+' % prikaza sa sjenilima')
   }
   split(slider.value);
   slider.oninput=()=>split(slider.value);
